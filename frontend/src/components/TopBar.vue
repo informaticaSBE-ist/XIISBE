@@ -7,6 +7,7 @@ import NavBar from '@/components/NavBar.vue'
 
 const navbarItems = [
   { name: 'Início', path: '/', icon: 'mdi-home' },
-  { name: 'Pessoas', path: '/people', icon: 'mdi-account-group' }
+  { name: 'Pessoas', path: '/people', icon: 'mdi-account-group' },
+  { name: 'Atividades', path: '/activities', icon: 'mdi-calendar-star' }
 ]
 </script>
