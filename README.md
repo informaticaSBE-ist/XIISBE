@@ -11,7 +11,7 @@
   - [Spring-boot](https://spring.io/)
   - [Vue.js](https://vuejs.org/) + [Vuetify](https://vuetifyjs.com/)
 
-## Run Locally
+## How to Run Locally
 
 ### Database
 
