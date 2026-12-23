@@ -2,6 +2,7 @@ import axios from 'axios'
 import { useAppearanceStore } from '@/stores/appearance'
 import SBEError from '@/models/SBEError'
 import type PersonDto from '@/models/PersonDto'
+import type MemberDto from '@/models/MemberDto'
 
 const httpClient = axios.create()
 httpClient.defaults.timeout = 50000
@@ -23,6 +24,10 @@ export default class RemoteServices {
     return httpClient.delete(`/people/${personId}`)
   }
 
+  // --- Members ---
+  static async getMembers(): Promise<MemberDto[]> {
+    return httpClient.get('/members')
+  }
   // --- Errors ---
   static async errorMessage(error: any): Promise<string> {
     if (error.message === 'Network Error') {

@@ -1,6 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '@/views/HomeView.vue'
 import PeopleView from '@/views/people/PeopleView.vue'
+import MeetTheTeamView from '@/views/team/MeetTheTeamView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -14,6 +15,11 @@ const router = createRouter({
       path: '/people',
       name: 'people',
       component: PeopleView
+    },
+    {
+      path: '/team',
+      name: 'meet-the-team',
+      component: MeetTheTeamView
     }
   ]
 })
