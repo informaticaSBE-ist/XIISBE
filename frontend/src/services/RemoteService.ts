@@ -2,6 +2,7 @@ import axios from 'axios'
 import { useAppearanceStore } from '@/stores/appearance'
 import SBEError from '@/models/SBEError'
 import type PersonDto from '@/models/PersonDto'
+import type ActivityDto from '@/models/ActivityDto'
 
 const httpClient = axios.create()
 httpClient.defaults.timeout = 50000
@@ -21,6 +22,11 @@ export default class RemoteServices {
 
   static async deletePerson(personId: number): Promise<void> {
     return httpClient.delete(`/people/${personId}`)
+  }
+
+  // --- Activities ---
+  static async getActivities(): Promise<ActivityDto[]> {
+    return httpClient.get('/activities')
   }
 
   // --- Errors ---
