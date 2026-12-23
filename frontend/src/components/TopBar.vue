@@ -1,3 +1,4 @@
+
 <template>
   <NavBar :navbarItems="navbarItems" />
 </template>
@@ -6,7 +7,9 @@
 import NavBar from '@/components/NavBar.vue'
 
 const navbarItems = [
-  { name: 'Início', path: '/', icon: 'mdi-home' },
-  { name: 'Pessoas', path: '/people', icon: 'mdi-account-group' }
+  { name: 'Home', path: '/' },
+  { name: 'Activities' },
+  { name: 'Schedule' },
+  { name: 'Meet the Team' }
 ]
 </script>
